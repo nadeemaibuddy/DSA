@@ -62,6 +62,8 @@ int main()
     //insert 
     s2.insert(5,"hello");
 
-
+   int pos=s.find_first_not_of('0');
+   //return the position(index) of the element which is not '0' or any other
+   //return -1 if no element found other then the not of element
 
 }
